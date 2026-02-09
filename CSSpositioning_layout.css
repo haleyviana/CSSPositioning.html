@@ -1,0 +1,65 @@
+
+
+#jumpMenu{
+    position: fixed;
+    top:0;
+    left:0;
+    width:220px;
+    height:100vh;
+    background:orange;
+    padding:15px;
+}
+
+
+main{
+    padding-left:250px;
+    padding-top:140px;
+}
+
+
+
+header{
+    position:fixed;
+    top:0;
+    left:250px;             
+    right:0;
+    background:red;
+    text-align:center;
+}
+
+header nav{
+    display:flex;
+    justify-content:center;
+    background:black;
+    padding:30px;
+}
+
+h1{
+    width:300px;
+    padding: 10px;
+}
+
+
+#container{
+    display:flex;
+    flex-wrap:wrap;  
+    justify-content:center;
+    gap:20px;
+}
+
+article{
+    width:300px;
+    padding: 10px;
+}
+
+
+#thanks{
+    position:fixed;
+    bottom:0;
+    right:0;
+    background:lightblue;
+    padding:10px;
+    font-size:25px;
+}
+
+
